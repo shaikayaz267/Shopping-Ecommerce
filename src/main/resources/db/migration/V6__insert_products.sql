@@ -22,7 +22,7 @@ VALUES
 2499.00,
 4.7,
 100,
-'https://dummyimage.com/levis-jeans',
+'/products/men/levis-jeans.jpg',
 1,
 NOW(),
 NOW()
@@ -34,7 +34,7 @@ NOW()
 1499.00,
 4.5,
 150,
-'https://dummyimage.com/nike-shirt',
+'/products/men/nike-tshirt.jpg',
 1,
 NOW(),
 NOW()
@@ -46,7 +46,7 @@ NOW()
 2999.00,
 4.6,
 80,
-'https://dummyimage.com/puma-hoodie',
+'/products/men/puma-hoodie.jpg',
 1,
 NOW(),
 NOW()
@@ -58,7 +58,7 @@ NOW()
 1999.00,
 4.4,
 90,
-'https://dummyimage.com/allen-solly',
+'/products/men/allen-solly-shirt.jpg',
 1,
 NOW(),
 NOW()
@@ -70,7 +70,7 @@ NOW()
 1799.00,
 4.3,
 110,
-'https://dummyimage.com/us-polo',
+'/products/men/us-polo-tshirt.jpg',
 1,
 NOW(),
 NOW()
@@ -82,7 +82,7 @@ NOW()
 5499.00,
 4.8,
 40,
-'https://dummyimage.com/woodland',
+'/products/men/woodland-jacket.jpg',
 1,
 NOW(),
 NOW()
@@ -94,7 +94,7 @@ NOW()
 2699.00,
 4.6,
 75,
-'https://dummyimage.com/wrangler',
+'/products/men/wrangler-jeans.jpg',
 1,
 NOW(),
 NOW()
@@ -106,7 +106,7 @@ NOW()
 1899.00,
 4.2,
 120,
-'https://dummyimage.com/peter-england',
+'/products/men/peter-england-pant.jpg',
 1,
 NOW(),
 NOW()
@@ -118,7 +118,7 @@ NOW()
 2199.00,
 4.5,
 95,
-'https://dummyimage.com/adidas-track',
+'/products/men/adidas-trackpant.jpg',
 1,
 NOW(),
 NOW()
@@ -130,7 +130,7 @@ NOW()
 2599.00,
 4.7,
 70,
-'https://dummyimage.com/louis-philippe',
+'/products/men/louis-philippe-shirt.jpg',
 1,
 NOW(),
 NOW()
@@ -146,7 +146,7 @@ NOW()
 4999.00,
 4.8,
 60,
-'https://dummyimage.com/silk-saree',
+'/products/women/silk-saree.jpg',
 2,
 NOW(),
 NOW()
@@ -158,7 +158,7 @@ NOW()
 1499.00,
 4.5,
 140,
-'https://dummyimage.com/kurti',
+'/products/women/designer-kurti.jpg',
 2,
 NOW(),
 NOW()
@@ -170,7 +170,7 @@ NOW()
 2399.00,
 4.4,
 85,
-'https://dummyimage.com/women-hoodie',
+'/products/women/womens-hoodie.jpg',
 2,
 NOW(),
 NOW()
@@ -182,7 +182,7 @@ NOW()
 1999.00,
 4.3,
 70,
-'https://dummyimage.com/long-skirt',
+'/products/women/long-skirt.jpg',
 2,
 NOW(),
 NOW()
@@ -194,7 +194,7 @@ NOW()
 1299.00,
 4.2,
 110,
-'https://dummyimage.com/palazzo',
+'/products/women/palazzo.jpg',
 2,
 NOW(),
 NOW()
@@ -206,7 +206,7 @@ NOW()
 999.00,
 4.1,
 150,
-'https://dummyimage.com/women-tshirt',
+'/products/women/womens-tshirt.jpg',
 2,
 NOW(),
 NOW()
@@ -218,7 +218,7 @@ NOW()
 3499.00,
 4.6,
 55,
-'https://dummyimage.com/denim-jacket',
+'/products/women/denim-jacket.jpg',
 2,
 NOW(),
 NOW()
@@ -230,7 +230,7 @@ NOW()
 799.00,
 4.4,
 180,
-'https://dummyimage.com/leggings',
+'/products/women/leggings.jpg',
 2,
 NOW(),
 NOW()
@@ -242,7 +242,7 @@ NOW()
 6999.00,
 4.9,
 30,
-'https://dummyimage.com/gown',
+'/products/women/gown.jpg',
 2,
 NOW(),
 NOW()
@@ -254,7 +254,7 @@ NOW()
 1199.00,
 4.3,
 120,
-'https://dummyimage.com/top',
+'/products/women/womens-top.jpg',
 2,
 NOW(),
 NOW()
@@ -270,7 +270,7 @@ NOW()
 3999.00,
 4.8,
 90,
-'https://dummyimage.com/titan',
+'/products/accessories/titan-watch.jpg',
 3,
 NOW(),
 NOW()
@@ -282,7 +282,7 @@ NOW()
 2499.00,
 4.5,
 100,
-'https://dummyimage.com/fastrack',
+'/products/accessories/fastrack-watch.jpg',
 3,
 NOW(),
 NOW()
@@ -294,7 +294,7 @@ NOW()
 899.00,
 4.4,
 150,
-'https://dummyimage.com/wallet',
+'/products/accessories/wallet.jpg',
 3,
 NOW(),
 NOW()
@@ -306,7 +306,7 @@ NOW()
 2899.00,
 4.6,
 80,
-'https://dummyimage.com/handbag',
+'/products/accessories/handbag.jpg',
 3,
 NOW(),
 NOW()
@@ -318,7 +318,7 @@ NOW()
 1599.00,
 4.5,
 120,
-'https://dummyimage.com/sunglasses',
+'/products/accessories/sunglasses.jpg',
 3,
 NOW(),
 NOW()
@@ -330,7 +330,7 @@ NOW()
 999.00,
 4.4,
 100,
-'https://dummyimage.com/belt',
+'/products/accessories/belt.jpg',
 3,
 NOW(),
 NOW()
@@ -342,7 +342,7 @@ NOW()
 2499.00,
 4.7,
 65,
-'https://dummyimage.com/backpack',
+'/products/accessories/backpack.jpg',
 3,
 NOW(),
 NOW()
@@ -354,7 +354,7 @@ NOW()
 3499.00,
 4.8,
 75,
-'https://dummyimage.com/earbuds',
+'/products/accessories/earbuds.jpg',
 3,
 NOW(),
 NOW()
@@ -366,7 +366,7 @@ NOW()
 1899.00,
 4.5,
 90,
-'https://dummyimage.com/perfume',
+'/products/accessories/perfume.jpg',
 3,
 NOW(),
 NOW()
@@ -378,7 +378,7 @@ NOW()
 699.00,
 4.2,
 130,
-'https://dummyimage.com/cap',
+'/products/accessories/cap.jpg',
 3,
 NOW(),
 NOW()
